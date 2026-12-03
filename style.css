@@ -1,0 +1,85 @@
+:root {
+  --bg: #0F172A;
+  --surface: #1E293B;
+  --border: #334155;
+  --text: #E2E8F0;
+  --muted: #94A3B8;
+  --accent: #3B82F6;
+  --success: #10B981;
+  --sale: #F59E0B;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+}
+
+.muted { color: var(--muted); }
+.price { color: var(--success); font-weight: 600; }
+
+.navbar { border-bottom: 1px solid var(--border); }
+
+.hero { background: var(--bg); }
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  border-radius: 10px;
+}
+.btn-primary:hover { background: #2563EB; border-color: #2563EB; }
+
+.btn-outline-light {
+  border-color: var(--border);
+  color: var(--text);
+  border-radius: 10px;
+}
+.btn-outline-light:hover { background: var(--border); color: var(--text); }
+
+.filter-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+.filter-btn.active { background: var(--accent); border-color: var(--accent); }
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.product-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+.emoji { font-size: 3rem; text-align: center; }
+.old-price { color: var(--muted); text-decoration: line-through; font-size: 0.85rem; }
+
+.badge-sale {
+  background: var(--sale);
+  color: #1E293B;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  font-weight: 500;
+}
+
+.offcanvas, .modal-content {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.offcanvas { border-radius: 0; }
+.offcanvas-header, .modal-header, .modal-footer { border-color: var(--border); }
+
+.cart-row {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.details-table td { padding: 4px 0; color: var(--text); }
+.details-table td:first-child { color: var(--muted); width: 40%; }
